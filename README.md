@@ -81,7 +81,7 @@
   requests.
   
   6) Browse through the detected fixations using the arrow buttons (or Z
-  and X keys on the keyboard) in the left panel of GazeCode.
+  and X keys on the keyboard) in the left panel of GazeCode. J on the keyboard lets you jump to a specific fixation. T on the keyboard lets you jump to a specific time and finds you the closest fixation to that timestamp.
   
   7) Assign a category to a fixation by using the category buttons in the
   right panel of GazeCode or use (numpad) keyboard keys 1-9. Category
